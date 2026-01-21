@@ -1,0 +1,7 @@
+{
+  "name": "LinguaReal",
+  "description": "Transforme conteúdos reais (PDF, imagens, YouTube) em aulas de inglês didáticas e profundas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
